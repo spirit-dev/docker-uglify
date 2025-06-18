@@ -1,8 +1,26 @@
-# DockerFiles
+# uglify
+
+[![GitLab Sync](https://img.shields.io/badge/gitlab_sync-uglify-blue?style=for-the-badge&logo=gitlab)](https://gitlab-internal.spirit-dev.net/github-mirror/docker-uglify) <!-- markdownlint-disable MD041 -->
+[![GitHub Mirror](https://img.shields.io/badge/github_mirror-uglify-blue?style=for-the-badge&logo=github)](https://github.com/spirit-dev/docker-uglify)
+
+<!--TOC-->
+
+- [uglify](#uglify)
+  - [Documentation](#documentation)
+    - [Os](#os)
+  - [TEST](#test)
+    - [Prerequisite](#prerequisite)
+    - [Linux](#linux)
+    - [MacOS](#macos)
+    - [Others](#others)
+    - [Usage](#usage)
+  - [Resource](#resource)
+
+<!--TOC-->
 
 This repository is dedicated to oficial images used in our differents projects / microservices
 
-**Technically speaking**
+**Technically speaking** <!-- markdownlint-disable MD036 -->
 
 - CICD in place to ease build and push of images
 - Testing solution for images
@@ -10,7 +28,6 @@ This repository is dedicated to oficial images used in our differents projects /
 - Harmonization of naming convention
 
 **Organization view**
-​
 
 - Easier security patches for the entire organization
 - storage possibility for non-service related images
@@ -24,9 +41,9 @@ This repository is dedicated to oficial images used in our differents projects /
 
 ### Os
 
-- [**Alpine**](images/os/alpine/Readme.md)
+- [**Alpine**](https://gitlab-internal.spirit-dev.net/infrastructure/docker/uglify)
 
-## Test
+## TEST
 
 ### Prerequisite
 
